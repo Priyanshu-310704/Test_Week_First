@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container"></div>
+    <script>
+        const container=document.getElementById('container');
+        const ulist=document.createElement('ul');
+        container.appendChild(ulist);
+        const students=[
+            { name: "Rahul", marks: 85 },
+            { name: "Priya", marks: 92 },
+            { name: "Amit", marks: 78 }
+        ]
+        students.forEach(student => {
+            const li=document.createElement('li');
+            li.textContent=`${student.name} - ${student.marks}`;
+            li.style.backgroundColor = "#d1e7dd";
+            li.style.padding = "8px";
+            li.style.margin = "5px 0";
+            ulist.appendChild(li);
+        });
+    </script>
+</body>
+</html>
