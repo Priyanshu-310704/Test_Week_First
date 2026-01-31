@@ -1,3 +1,5 @@
-Name -> Priyanshu
-Registration number -> 12303126
-Roll No. -> 5
+## Student Information
+
+- **Name:** Priyanshu  
+- **Registration Number:** 12303126  
+- **Roll Number:** 5
